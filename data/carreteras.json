@@ -1,17 +1,7 @@
 {
   "source_url": "https://www.dgt.es/estaticos/movilidad/CarreterasCortadasIncendios.pdf",
-  "fetched_at": "2026-12-14T15:31:06.696771+00:00",
-  "count": 1,
-  "roads": [
-    {
-      "zona": "Castilla y León Palencia",
-      "carretera": "P-220",
-      "pk_ini": "18.0",
-      "pk_fin": "18.2",
-      "sentido": "DESCONOCIDO",
-      "localizacion": ". AMBOS SENTIDOS Brañosera",
-      "nivel": "NEGRO"
-    }
-  ],
+  "fetched_at": "2026-12-15T12:34:59.379740+00:00",
+  "count": 0,
+  "roads": [],
   "unparsed_lines": []
 }
